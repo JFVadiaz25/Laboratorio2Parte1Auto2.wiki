@@ -107,7 +107,7 @@ y = F(x) + x
 
 ---
 
-## Comparación general
+ Comparación general
 
 | Arquitectura | Año | Innovación clave | Profundidad típica | Uso común |
 |---------------|-----|------------------|--------------------|------------|
