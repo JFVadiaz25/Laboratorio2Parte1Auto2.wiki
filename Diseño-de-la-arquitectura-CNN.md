@@ -2,6 +2,6 @@
 
 lorem ipsum
 
-#Creación de nuestra acrquitectura con respecto a investigación
+# creación de nuestra acrquitectura con respecto a investigación
 
 lorem ipsum
