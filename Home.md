@@ -7,12 +7,12 @@ La wiki está organizada de tal manera que cuenta con los apartados pedidos en l
 1. Análisis del problema
 * Exploración del data set y retos encontrados
 
-2. Concepto e implementación del dataLoader 
+2. Concepto e implementación del DataLoader 
 
 3. Diseño de la arquitectura CNN 
-* Investigacón de las diferentes arquitecturas 
-   * Arquitecturas seleccionadas
-* Creación de nuestra acrquitectura con respecto a investigación 
+* Investigación de las diferentes arquitecturas 
+* Arquitecturas seleccionadas y justificación
+ 
 
 4. Compilación y entrenamiento del modelo
 
