@@ -1,11 +1,11 @@
 # Investigación de las diferentes arquitecturas
 
-## LeNet
+LeNet
 
 **LeNet** es una de las primeras arquitecturas de redes neuronales convolucionales (CNN) y fue desarrollada por **Yann LeCun** a finales de los años 80 y principios de los 90.  
 Su versión más conocida es **LeNet-5 (1998)**, que marcó un antes y un después en el reconocimiento automático de imágenes, especialmente en la lectura de dígitos escritos a mano (por ejemplo, los del dataset **MNIST**).
 
-### 🧠 Arquitectura de LeNet-5
+🧠 Arquitectura de LeNet-5
 
 LeNet-5 tiene **7 capas entrenables**, sin contar la capa de entrada.  
 Alterna **capas convolucionales**, de **pooling (submuestreo)** y **totalmente conectadas**.
@@ -23,7 +23,7 @@ Alterna **capas convolucionales**, de **pooling (submuestreo)** y **totalmente c
 
 ---
 
-## AlexNet
+ AlexNet
 
 **AlexNet** fue desarrollada por **Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton** en 2012.  
 Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus competidores, marcando el inicio del uso masivo de las redes profundas (deep learning).
@@ -35,7 +35,7 @@ Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus
 - Aplica **Data Augmentation** (aumentar datos artificialmente).  
 - Se entrena con **GPU**, permitiendo trabajar con millones de parámetros.
 
-### 🧱 Arquitectura
+🧱 Arquitectura
 
 | Capa | Tipo | Tamaño entrada | Tamaño salida | Descripción |
 |------|------|----------------|----------------|--------------|
@@ -54,7 +54,7 @@ Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus
 
 ---
 
-## VGGNet
+ VGGNet
 
 **VGGNet**, desarrollada por el grupo **Visual Geometry Group (VGG)** de la Universidad de Oxford en 2014, buscó **profundizar las redes** manteniendo la simplicidad del diseño.
 
@@ -64,7 +64,7 @@ Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus
 - La versión más conocida es **VGG-16**, con 16 capas de peso entrenable.  
 - No introduce nuevos tipos de capas, solo aumenta la **profundidad**.
 
-### 🧩 Arquitectura de VGG-16 (simplificada)
+ 🧩 Arquitectura de VGG-16 (simplificada)
 
 | Bloque | Capas | Filtros | Tamaño |
 |---------|--------|---------|--------|
@@ -79,7 +79,7 @@ Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus
 
 ---
 
-## ResNet
+ResNet
 
 **ResNet (Residual Network)** fue propuesta por **Kaiming He et al.** en 2015 y resolvió el problema de **degradación de precisión** al aumentar la profundidad de las redes.
 
@@ -98,7 +98,7 @@ Por tanto, la salida del bloque es:
 y = F(x) + x
 \]
 
-### 🧱 Ejemplo: ResNet-50
+🧱 Ejemplo: ResNet-50
 
 - 50 capas en total  
 - 1 capa inicial de convolución 7×7  
@@ -118,7 +118,7 @@ y = F(x) + x
 
 ---
 
-## 🧩 Conclusión
+ 🧩 Conclusión
 
 Cada arquitectura supuso un paso importante en la evolución de las redes convolucionales:
 
