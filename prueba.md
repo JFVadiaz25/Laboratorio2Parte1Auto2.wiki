@@ -28,7 +28,7 @@ Alterna **capas convolucionales**, de **pooling (submuestreo)** y **totalmente c
 **AlexNet** fue desarrollada por **Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton** en 2012.  
 Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus competidores, marcando el inicio del uso masivo de las redes profundas (deep learning).
 
-### ⚙️ Características principales
+⚙️ Características principales
 
 - Introduce **ReLU (Rectified Linear Unit)** como función de activación.  
 - Usa **Dropout** para reducir el sobreajuste.  
@@ -58,7 +58,7 @@ Ganó el concurso **ImageNet** ese año con una diferencia enorme respecto a sus
 
 **VGGNet**, desarrollada por el grupo **Visual Geometry Group (VGG)** de la Universidad de Oxford en 2014, buscó **profundizar las redes** manteniendo la simplicidad del diseño.
 
-### 🔍 Características
+ 🔍 Características
 
 - Uso sistemático de **convoluciones 3×3** y **pooling 2×2**.  
 - La versión más conocida es **VGG-16**, con 16 capas de peso entrenable.  
@@ -89,7 +89,7 @@ ResNet
 - Permite redes de **más de 100 capas** sin pérdida de rendimiento.  
 - Es la base de muchas arquitecturas modernas (ResNet-50, ResNet-101, etc.).
 
-### 🔗 Estructura de un bloque residual
+🔗 Estructura de un bloque residual
 
 En lugar de aprender una función directa \( H(x) \), la red aprende una **corrección residual** \( F(x) = H(x) - x \).  
 Por tanto, la salida del bloque es:
