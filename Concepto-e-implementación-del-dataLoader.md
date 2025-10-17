@@ -1,6 +1,6 @@
 # Carga de datos
 
-Para poder entrenar un modelo de deep learning (CNN) en nuestro caso, primero hay que hacer una correcta carga de datos. Como hemos mencionado anteriormente en este proyecto estamos manejando el dataset de kaggle "Chest X-Ray Images (Pneumonia)" el cual pesa aprox 2GB. 
+Para poder entrenar un modelo de deep learning (CNN en nuestro caso), primero hay que hacer una correcta carga de datos. Como hemos mencionado anteriormente en este proyecto estamos manejando el dataset de kaggle "Chest X-Ray Images (Pneumonia)" el cual pesa aprox 2GB. 
 Aunque no es un dataset de un tamaño exagerado, es también necesario hacer una buena carga para el entrenamiento del modelo, para que esto no se relentice y el procesamiento sea malo existe la herramienta DataLoader. 
 
 Un DataLoader es una herramienta que facilita la carga, organización y procesamiento eficiente de datos durante el entrenamiento de modelos de aprendizaje profundo.
