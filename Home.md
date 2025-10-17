@@ -1,3 +1,5 @@
+
+***
 En esta sección se encuentra el flujo de la información y análisis que se realizó para este laboratorio. 
 
 La wiki está organizada de tal manera que cuenta con los apartados pedidos en la guía y los añadidos para tener un adecuado flujo. 
@@ -15,4 +17,3 @@ La wiki está organizada de tal manera que cuenta con los apartados pedidos en l
 
 5.  Evaluación de resultados
 * Evaluación del modelo en el conjunto de prueba
-
