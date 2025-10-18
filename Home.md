@@ -18,3 +18,5 @@ La wiki está organizada de tal manera que cuenta con los apartados pedidos en l
 
 5.  Evaluación de resultados
 * Evaluación del modelo en el conjunto de prueba
+
+6. Sistema RAG
