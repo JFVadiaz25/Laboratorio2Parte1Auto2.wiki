@@ -20,19 +20,19 @@ En esta sección se encuentra el flujo de la información y análisis que se rea
 
 La wiki está organizada de tal manera que cuenta con los apartados pedidos en la guía y los añadidos para tener un adecuado flujo. 
 
-1. Análisis del problema
+1. [Análisis del problema](https://github.com/JFVadiaz25/Laboratorio2Parte1Auto2/wiki/1.-An%C3%A1lisis-del-Problema)
 * Exploración del data set y retos encontrados
 
-2. Concepto e implementación del DataLoader 
+2. [Concepto e implementación del DataLoader](https://github.com/JFVadiaz25/Laboratorio2Parte1Auto2/wiki/2.-Concepto-e-Implementaci%C3%B3n-del-DataLoader)
 
-3. Diseño de la arquitectura CNN 
+3. [Diseño de la arquitectura CNN](https://github.com/JFVadiaz25/Laboratorio2Parte1Auto2/wiki/3.-Dise%C3%B1o-de-Soluci%C3%B3n)
 * Investigación de las diferentes arquitecturas 
 * Arquitecturas seleccionadas y justificación
  
 
-4. Compilación y entrenamiento del modelo
+4. [Compilación y entrenamiento del modelo](https://github.com/JFVadiaz25/Laboratorio2Parte1Auto2/wiki/4.-Compilaci%C3%B3n-y-entrenamiento-del-modelo)
 
-5.  Evaluación de resultados
+5.  [Evaluación de resultados](https://github.com/JFVadiaz25/Laboratorio2Parte1Auto2/wiki/5.-Resultados)
 * Evaluación del modelo en el conjunto de prueba
 
-6. Sistema RAG
+6. [Sistema RAG](https://github.com/JFVadiaz25/Laboratorio2Parte1Auto2/wiki/6.-Sistema-RAG)
