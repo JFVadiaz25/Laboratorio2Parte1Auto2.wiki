@@ -1,5 +1,19 @@
 # NeumoNet 
 
+**Descripción del Proyecto**
+
+NeumoNet es un modelo de Deep Learning basado en ResNet diseñado para detectar neumonía a partir de radiografías de tórax.
+El proyecto utiliza bloques residuales para mejorar la precisión y acelerar el entrenamiento en comparación con redes convolucionales tradicionales.
+
+Equipo de Desarrolladores
+Nombre | Parte 2 Django
+-- | --
+Juan Vanegas | [https://github.com/JFVadiaz25/Laboratorio1Parte2Auto2](https://github.com/JFVadiaz25/Laboratorio1Parte2Auto2)
+Sara Marin |  [https://github.com/saramarin06/SaraMarin-P2LAB1-AUTO2.git](https://github.com/saramarin06/SaraMarin-P2LAB1-AUTO2.git)
+Camila Roa | [https://github.com/CamilaRoa-111/AUTOII-ROA.git](https://github.com/CamilaRoa-111/AUTOII-ROA.git)
+Sara Manco |[https://github.com/saramancohenao-cpu/Taller_1_auto](https://github.com/saramancohenao-cpu/Taller_1_auto)
+Leon Arboleda |  [https://github.com/arboledaLeon/Lab1-P2-AutomatizacionII](https://github.com/arboledaLeon/Lab1-P2-AutomatizacionII)
+Juan Giraldo | [https://github.com/juzz-o/LABORATORIO-PARTE-2/tree/main](https://github.com/juzz-o/LABORATORIO-PARTE-2/tree/main)
 
 ***
 En esta sección se encuentra el flujo de la información y análisis que se realizó para este laboratorio. 
